@@ -110,5 +110,18 @@ public double AlbedoIrradiance(Vector3d sunToBodyDirection, Vector3d observerToB
   return isotropicIrradiance * geometricFactor * bodyBondAlbedo;
 }
 ```
+# Other stuff
 
-WIP : https://www.desmos.com/calculator/avtgokyyju
+WIP "all-in-one" desmos graph : https://www.desmos.com/calculator/avtgokyyju
+
+Earth emissive irradiance (source : ECSS-E-ST-10-04C)
+```
+The Earth-emitted thermal radiation has a spectrum of a black body with a characteristic 
+average temperature of 288 K. The Earth infrared radiation also varies across the globe but 
+less than the albedo. It also shows a diurnal variation which is small over the ocean but can 
+amount to 20 % for desert areas. The average infrared radiation emitted by Earth is 230 W m-2. For an orbiting spacecraft, it 
+can  vary from 150 W m-2 to 350 W m-2. The diurnal variations can  amount to about 20 % 
+over desert areas while being smaller over the oceans.
+```
+
+
