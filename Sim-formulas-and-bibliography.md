@@ -110,3 +110,5 @@ public double AlbedoIrradiance(Vector3d sunToBodyDirection, Vector3d observerToB
   return isotropicIrradiance * geometricFactor * bodyBondAlbedo;
 }
 ```
+
+WIP : https://www.desmos.com/calculator/avtgokyyju
