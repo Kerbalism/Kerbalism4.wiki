@@ -43,11 +43,11 @@ Visualization for both formulas, in the case of Kerbin : https://www.desmos.com/
 
 This gives the final method: 
 ```cs
-public double IsotropicIrradianceAtAltitude(double starIrradiance, double altitude, double bodyRadius)
+public double IsotropicIrradianceAtAltitude(double irradiance, double altitude, double bodyRadius)
 {
   double radiusSquared = bodyRadius * bodyRadius;
   double altitudeSquared = altitude * altitude;
-  double nominator = starIrradiance * radiusSquared  * (altitudeSquared + 2 * altitude * radius);
+  double nominator = irradiance * radiusSquared  * (altitudeSquared + 2 * altitude * radius);
   return nominator / Math.Pow(altitude + radius, 4.0);
 }
 ```
