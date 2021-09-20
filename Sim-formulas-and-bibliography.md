@@ -82,6 +82,8 @@ We assume that the `CelestialBody.albedo` value is a bond albedo (since the stoc
 | Titan                         | 0,20        | 0,21             | 1      | 1,05     |
 | **Average (total)**           |             |                  |        | **1,28** |
 
+Note that in the context of our irradiance representing the flux at all wavelengths (not only visible light), this is likely wrong, as the above data for geometric albedo is for the human-visible portion of the electromagnetic spectrum, and values for other wavelengths (infrared, etc) can be significantly different ([source](https://sci-hub.se/https://doi.org/10.1016%2Fj.icarus.2016.09.023)) : https://i.imgur.com/dW123nS.png
+
 To apply that factor, we take the result of the sun-body-observer dot product, and apply a very basic polynomial, ensuring that the total energy is conserved (the [0 ; 1] integral is equal, see https://www.desmos.com/calculator/jtgsj3wc4v )
 
 The formula gives the following method :
