@@ -55,7 +55,9 @@ public double IsotropicIrradianceAtAltitude(double irradiance, double altitude, 
 ##  Phase angle and geometric albedo
 
 To take into account the phase angle, we apply a simple dot product between the body-sun direction and the body-vessel direction.
-Stock does this too. However, bodies aren't perfect lambertian surfaces : the incoming irradiance is **not** entirely diffused hemispherically, but (usually) more strongly toward the direction of the sun. The effect is described as the [opposition surge](https://en.wikipedia.org/wiki/Opposition_surge) and expressed by the [geometric albedo](https://en.wikipedia.org/wiki/Geometric_albedo).
+Stock does this too. 
+
+However, bodies aren't perfect lambertian surfaces : the incoming irradiance is **not entirely** diffused hemispherically, but (usually) more strongly toward the direction of the source (the sun). The effect is described as the [opposition surge](https://en.wikipedia.org/wiki/Opposition_surge) and expressed by the [geometric albedo](https://en.wikipedia.org/wiki/Geometric_albedo).
 
 We assume that the `CelestialBody.albedo` value is a bond albedo (since the stock code assume a [0 ; 1] range). We assume that the "average" geometric albedo is ~1.25 times the bond albedo on average, based on some quick and dirty data crunching :
 |              Body             | Bond albedo | Geometric albedo | Atmo ? |   Ratio  |
