@@ -5,7 +5,7 @@
 The goal is to take the solar irradiance received by the body, and compute the resulting reflected irradiance for an observer.
 We need to :
 - Apply the inverse square law (quantity is inversely proportional to the square of the distance)
-- Take into account the fact that a body doesn't "mirror" the received energy, but "diffuse" it. At this point, we assume it's a [lambertian surface](https://en.wikipedia.org/wiki/Diffuse_reflection) and that all energy is reflected isotropically on the hemisphere.
+- Take into account the fact that a body doesn't "mirror" the received energy, but "diffuse" it. At this point, we assume it's a [lambertian surface](https://en.wikipedia.org/wiki/Diffuse_reflection) and that all energy is reflected isotropically hemispherically.
 - Take into account the fact that the visible fraction of the body sphere is dependent on the altitude. At an altitude close to 0, the reflected solar irradiance should be near 0. 
 
 Note : the stock code uses the same formula, excepted that it doesn't take that last point into account, consequently, it gives plain wrong values at medium/low altitudes.
