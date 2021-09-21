@@ -113,6 +113,7 @@ public double AlbedoIrradiance(Vector3d sunToBodyDirection, Vector3d observerToB
 # Other stuff
 
 WIP "all-in-one" desmos graph : https://www.desmos.com/calculator/avtgokyyju
+https://www.desmos.com/calculator/4e73qklv9n
 
 Earth emissive irradiance (source : ECSS-E-ST-10-04C)
 ```
